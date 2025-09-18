@@ -16,7 +16,9 @@ node4.next = node5
 node5.next = node6
 node6.next = node7
 current_node = node1
+sum_total = 0
 while current_node:
-  print(current_node.data,end="->")
+  # print(current_node.data,end="->")
+  sum_total += current_node.data 
   current_node = current_node.next
-print("Null")
+print(sum_total)
